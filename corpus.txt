@@ -1,0 +1,91 @@
+Pengantar Dasar Ilmu Komputer dan Pemrograman
+
+Ilmu komputer adalah bidang ilmu yang mempelajari komputer dan berbagai fenomena terkait, mulai dari perancangan algoritma, struktur data, sistem operasi, jaringan komputer, basis data, hingga kecerdasan buatan. Mahasiswa informatika perlu memahami dasar-dasar ini sebelum melangkah ke topik yang lebih kompleks seperti pengembangan perangkat lunak skala besar atau penelitian kecerdasan buatan. Pemahaman yang kuat terhadap konsep dasar akan membantu mahasiswa dalam menyelesaikan berbagai permasalahan komputasi dengan cara yang efisien dan terstruktur.
+
+Algoritma dan Struktur Data
+
+Algoritma adalah kumpulan langkah-langkah logis yang disusun secara berurutan untuk menyelesaikan suatu masalah. Sebuah algoritma yang baik harus memiliki sifat jelas, terbatas jumlah langkahnya, dan menghasilkan keluaran yang benar untuk setiap masukan yang valid. Dalam dunia pemrograman, algoritma sering digambarkan menggunakan flowchart atau pseudocode sebelum diterjemahkan ke dalam bahasa pemrograman tertentu seperti Python, Java, atau C++.
+
+Struktur data adalah cara penyimpanan dan pengorganisasian data agar dapat digunakan secara efisien. Beberapa struktur data dasar yang wajib dipahami mahasiswa informatika antara lain array, linked list, stack, queue, tree, dan graph. Array merupakan struktur data paling sederhana yang menyimpan elemen dengan tipe data sama dalam urutan memori yang berurutan. Akses elemen pada array dapat dilakukan secara langsung menggunakan indeks, sehingga kompleksitas waktu aksesnya adalah O(1).
+
+Linked list berbeda dengan array karena elemen-elemennya tidak disimpan secara berurutan dalam memori, melainkan dihubungkan melalui pointer atau referensi. Setiap elemen dalam linked list disebut node, yang terdiri dari data dan referensi ke node selanjutnya. Keuntungan utama linked list adalah kemudahan dalam melakukan penyisipan dan penghapusan elemen tanpa perlu menggeser elemen lain, berbeda dengan array yang memerlukan pergeseran elemen ketika terjadi penyisipan di tengah.
+
+Stack adalah struktur data yang bekerja dengan prinsip Last In First Out atau LIFO, artinya elemen yang terakhir masuk akan menjadi elemen pertama yang keluar. Operasi utama pada stack adalah push untuk menambahkan elemen dan pop untuk mengambil elemen teratas. Stack banyak digunakan dalam implementasi fungsi rekursif, evaluasi ekspresi matematika, serta mekanisme undo pada aplikasi perangkat lunak.
+
+Queue merupakan struktur data dengan prinsip First In First Out atau FIFO, di mana elemen yang pertama masuk akan menjadi elemen pertama yang keluar. Queue sering digunakan dalam sistem penjadwalan proses pada sistem operasi, antrian permintaan pada server, serta algoritma pencarian seperti Breadth First Search pada graph.
+
+Tree adalah struktur data hierarkis yang terdiri dari node-node yang saling terhubung membentuk struktur seperti pohon, dengan satu node sebagai root dan node-node lainnya sebagai cabang. Binary tree adalah jenis tree yang setiap node-nya memiliki maksimal dua anak. Binary search tree adalah variasi binary tree yang memiliki sifat khusus, yaitu nilai pada subtree kiri selalu lebih kecil dari node induk, sedangkan nilai pada subtree kanan selalu lebih besar.
+
+Graph adalah struktur data yang terdiri dari kumpulan node atau vertex yang dihubungkan oleh edge atau sisi. Graph dapat bersifat berarah atau directed, maupun tidak berarah atau undirected. Graph banyak digunakan untuk memodelkan jaringan sosial, peta jalan, jaringan komputer, dan berbagai permasalahan optimasi seperti pencarian jalur terpendek menggunakan algoritma Dijkstra.
+
+Konsep Dasar Pemrograman
+
+Pemrograman adalah proses menulis instruksi yang dapat dipahami dan dieksekusi oleh komputer untuk menyelesaikan suatu tugas tertentu. Bahasa pemrograman menyediakan sintaks dan semantik yang memungkinkan programmer menuliskan logika program secara terstruktur. Variabel adalah tempat penyimpanan data sementara dalam program yang memiliki nama dan tipe data tertentu, seperti integer untuk angka bulat, float untuk angka desimal, string untuk teks, dan boolean untuk nilai benar atau salah.
+
+Fungsi adalah blok kode yang dirancang untuk menjalankan tugas tertentu dan dapat dipanggil berulang kali dalam program. Penggunaan fungsi membantu programmer menghindari duplikasi kode dan membuat program lebih mudah dipelihara. Konsep parameter dan return value sangat penting dalam fungsi, di mana parameter adalah nilai yang dikirimkan ke dalam fungsi, sedangkan return value adalah nilai yang dikembalikan oleh fungsi setelah proses selesai.
+
+Struktur kontrol dalam pemrograman terdiri dari percabangan dan perulangan. Percabangan menggunakan pernyataan if, else if, dan else untuk menentukan jalur eksekusi program berdasarkan kondisi tertentu. Perulangan menggunakan pernyataan for atau while untuk mengeksekusi blok kode secara berulang selama kondisi tertentu terpenuhi. Pemahaman yang baik terhadap struktur kontrol akan membantu programmer menulis logika program yang efisien.
+
+Pemrograman berorientasi objek atau object oriented programming adalah paradigma pemrograman yang mengorganisasikan kode ke dalam objek-objek yang merepresentasikan entitas dunia nyata. Konsep dasar dalam pemrograman berorientasi objek meliputi class, object, inheritance, polymorphism, dan encapsulation. Class adalah cetak biru atau blueprint yang mendefinisikan atribut dan method dari suatu objek, sedangkan object adalah instansiasi nyata dari class tersebut.
+
+Inheritance memungkinkan sebuah class baru mewarisi atribut dan method dari class yang sudah ada, sehingga mengurangi duplikasi kode dan mempermudah pengembangan sistem yang kompleks. Polymorphism memungkinkan satu method memiliki perilaku berbeda tergantung pada objek yang memanggilnya. Encapsulation adalah konsep yang menyembunyikan detail implementasi internal suatu objek dan hanya menampilkan antarmuka yang diperlukan kepada pengguna.
+
+Basis Data dan Sistem Manajemen Basis Data
+
+Basis data adalah kumpulan data yang terorganisasi dan disimpan secara elektronik dalam sistem komputer. Sistem manajemen basis data atau database management system adalah perangkat lunak yang digunakan untuk mengelola basis data, termasuk operasi penyimpanan, pengambilan, pembaruan, dan penghapusan data. Contoh sistem manajemen basis data yang populer antara lain MySQL, PostgreSQL, Oracle, dan Microsoft SQL Server.
+
+Basis data relasional menyimpan data dalam bentuk tabel yang terdiri dari baris dan kolom, di mana setiap tabel memiliki kunci utama atau primary key yang berfungsi sebagai identitas unik untuk setiap baris data. Hubungan antar tabel dibangun menggunakan kunci asing atau foreign key yang merujuk pada primary key di tabel lain. Structured Query Language atau SQL adalah bahasa standar yang digunakan untuk berinteraksi dengan basis data relasional, termasuk perintah SELECT untuk mengambil data, INSERT untuk menambahkan data, UPDATE untuk memperbarui data, dan DELETE untuk menghapus data.
+
+Normalisasi basis data adalah proses pengorganisasian data dalam basis data untuk mengurangi redundansi dan meningkatkan integritas data. Terdapat beberapa tahap normalisasi yang dikenal dengan istilah bentuk normal pertama, kedua, dan ketiga. Setiap tahap normalisasi memiliki aturan tertentu yang harus dipenuhi agar struktur basis data menjadi lebih efisien dan konsisten.
+
+Selain basis data relasional, terdapat juga basis data non relasional atau NoSQL yang dirancang untuk menangani data dengan struktur yang lebih fleksibel, seperti dokumen, key-value, kolom, atau graph. Contoh basis data NoSQL yang populer antara lain MongoDB yang berbasis dokumen, Redis yang berbasis key-value, dan Neo4j yang berbasis graph. Basis data NoSQL sering digunakan dalam aplikasi yang membutuhkan skalabilitas tinggi dan struktur data yang dinamis.
+
+Jaringan Komputer
+
+Jaringan komputer adalah kumpulan dua atau lebih komputer yang saling terhubung untuk berbagi sumber daya dan informasi. Jaringan komputer dapat diklasifikasikan berdasarkan area cakupannya, seperti Local Area Network atau LAN yang mencakup area terbatas seperti gedung atau kampus, Metropolitan Area Network atau MAN yang mencakup area kota, dan Wide Area Network atau WAN yang mencakup area yang lebih luas seperti antar negara.
+
+Model referensi OSI atau Open Systems Interconnection adalah model konseptual yang menjelaskan bagaimana data berpindah dari satu perangkat ke perangkat lain melalui jaringan, terdiri dari tujuh lapisan yaitu physical, data link, network, transport, session, presentation, dan application. Setiap lapisan memiliki fungsi spesifik dalam proses komunikasi data, mulai dari transmisi sinyal fisik hingga interaksi dengan aplikasi pengguna.
+
+Protokol TCP/IP adalah kumpulan protokol yang menjadi dasar komunikasi di internet. Transmission Control Protocol atau TCP bertanggung jawab untuk memastikan data terkirim secara utuh dan berurutan, sedangkan Internet Protocol atau IP bertanggung jawab untuk pengalamatan dan routing paket data antar perangkat di jaringan. Setiap perangkat yang terhubung ke jaringan internet memiliki alamat IP unik yang digunakan untuk identifikasi.
+
+Router adalah perangkat jaringan yang berfungsi untuk menghubungkan beberapa jaringan yang berbeda dan menentukan jalur terbaik untuk pengiriman paket data. Switch adalah perangkat jaringan yang menghubungkan beberapa perangkat dalam satu jaringan lokal dan meneruskan data hanya ke perangkat tujuan yang sesuai berdasarkan alamat MAC. Pemahaman tentang perangkat jaringan ini penting bagi mahasiswa informatika yang ingin mendalami bidang jaringan komputer dan keamanan siber.
+
+Kecerdasan Buatan dan Pembelajaran Mesin
+
+Kecerdasan buatan atau artificial intelligence adalah cabang ilmu komputer yang berfokus pada pengembangan sistem yang dapat melakukan tugas-tugas yang biasanya membutuhkan kecerdasan manusia, seperti pengenalan pola, pengambilan keputusan, dan pemahaman bahasa alami. Pembelajaran mesin atau machine learning adalah salah satu cabang kecerdasan buatan yang memungkinkan komputer belajar dari data tanpa perlu diprogram secara eksplisit untuk setiap tugas.
+
+Terdapat tiga jenis utama pembelajaran mesin, yaitu supervised learning, unsupervised learning, dan reinforcement learning. Supervised learning melibatkan pelatihan model menggunakan data berlabel, di mana model belajar memetakan input ke output yang sudah diketahui. Contoh algoritma supervised learning meliputi regresi linear, decision tree, dan support vector machine. Unsupervised learning melibatkan data tanpa label, di mana model berusaha menemukan pola atau struktur tersembunyi dalam data, seperti clustering menggunakan algoritma K-means.
+
+Reinforcement learning adalah pendekatan di mana agen belajar mengambil tindakan dalam suatu lingkungan untuk memaksimalkan reward kumulatif. Agen berinteraksi dengan lingkungan, menerima feedback berupa reward atau punishment, dan secara bertahap memperbaiki strategi atau policy yang digunakan. Reinforcement learning banyak diaplikasikan dalam pengembangan game playing agent dan sistem kontrol robotik.
+
+Jaringan saraf tiruan atau neural network adalah model komputasi yang terinspirasi dari struktur otak manusia, terdiri dari lapisan-lapisan neuron yang saling terhubung. Setiap neuron menerima input, melakukan komputasi menggunakan fungsi aktivasi, dan menghasilkan output yang diteruskan ke neuron berikutnya. Deep learning adalah pengembangan dari neural network dengan banyak lapisan tersembunyi, yang memungkinkan model untuk mempelajari representasi data yang sangat kompleks.
+
+Model bahasa besar atau large language model adalah jenis model deep learning yang dilatih menggunakan korpus teks dalam jumlah sangat besar untuk memahami dan menghasilkan bahasa alami. Arsitektur transformer menjadi dasar dari hampir semua model bahasa besar modern, dengan mekanisme attention yang memungkinkan model untuk memberikan bobot perhatian berbeda pada setiap kata dalam kalimat berdasarkan konteksnya. Mekanisme self attention memungkinkan model memahami hubungan antar kata meskipun posisinya berjauhan dalam kalimat.
+
+Tokenisasi adalah proses memecah teks menjadi unit-unit kecil yang disebut token, yang dapat berupa kata, subkata, atau karakter, sebelum diproses oleh model bahasa. Setiap token kemudian diubah menjadi representasi numerik yang disebut embedding, yang merepresentasikan makna semantik dari token tersebut dalam bentuk vektor berdimensi tinggi. Proses embedding memungkinkan model untuk memahami hubungan semantik antar kata, di mana kata-kata dengan makna serupa akan memiliki representasi vektor yang berdekatan dalam ruang vektor.
+
+Sistem Operasi
+
+Sistem operasi adalah perangkat lunak yang mengelola sumber daya perangkat keras komputer dan menyediakan layanan dasar bagi program aplikasi. Fungsi utama sistem operasi meliputi manajemen proses, manajemen memori, manajemen perangkat input output, dan manajemen sistem berkas. Beberapa sistem operasi yang umum digunakan antara lain Windows, Linux, dan macOS.
+
+Manajemen proses dalam sistem operasi bertanggung jawab untuk menjadwalkan eksekusi proses-proses yang berjalan secara bersamaan. Setiap proses memiliki status tertentu, seperti running, ready, atau waiting, yang ditentukan oleh algoritma penjadwalan sistem operasi. Algoritma penjadwalan yang umum digunakan antara lain First Come First Served, Shortest Job First, dan Round Robin.
+
+Manajemen memori bertanggung jawab untuk mengalokasikan dan mendealokasikan memori bagi proses-proses yang berjalan. Konsep memori virtual memungkinkan sistem operasi menjalankan program yang ukurannya lebih besar dari memori fisik yang tersedia, dengan cara memindahkan sebagian data antara memori utama dan penyimpanan sekunder. Konsep paging dan segmentasi adalah dua teknik umum dalam implementasi memori virtual.
+
+Rekayasa Perangkat Lunak
+
+Rekayasa perangkat lunak adalah disiplin ilmu yang membahas pendekatan sistematis dalam pengembangan, pengoperasian, dan pemeliharaan perangkat lunak. Siklus hidup pengembangan perangkat lunak atau software development life cycle terdiri dari beberapa tahap, yaitu analisis kebutuhan, perancangan, implementasi, pengujian, dan pemeliharaan. Setiap tahap memiliki peran penting dalam memastikan perangkat lunak yang dihasilkan berkualitas dan sesuai dengan kebutuhan pengguna.
+
+Metodologi pengembangan perangkat lunak yang populer antara lain model waterfall dan metodologi agile. Model waterfall mengikuti pendekatan linear di mana setiap tahap harus diselesaikan sebelum melanjutkan ke tahap berikutnya. Metodologi agile menekankan pendekatan iteratif dan inkremental, dengan pengembangan dilakukan dalam siklus pendek yang disebut sprint, memungkinkan tim untuk lebih responsif terhadap perubahan kebutuhan.
+
+Pengujian perangkat lunak adalah proses untuk memastikan bahwa perangkat lunak berfungsi sesuai dengan spesifikasi yang telah ditentukan. Terdapat beberapa jenis pengujian, seperti unit testing yang menguji komponen kecil secara individual, integration testing yang menguji interaksi antar komponen, dan system testing yang menguji sistem secara keseluruhan. Version control system seperti Git digunakan untuk melacak perubahan kode sumber dan memfasilitasi kolaborasi antar pengembang dalam tim.
+
+Keamanan Siber
+
+Keamanan siber adalah bidang yang berfokus pada perlindungan sistem komputer, jaringan, dan data dari ancaman digital. Ancaman keamanan siber dapat berupa malware, phishing, serangan denial of service, dan akses tidak sah ke sistem. Enkripsi adalah teknik untuk mengubah data menjadi bentuk yang tidak dapat dibaca tanpa kunci dekripsi yang sesuai, digunakan untuk melindungi kerahasiaan data saat disimpan maupun saat dikirim melalui jaringan.
+
+Autentikasi dan otorisasi adalah dua konsep penting dalam keamanan sistem. Autentikasi adalah proses verifikasi identitas pengguna, sedangkan otorisasi adalah proses penentuan hak akses yang dimiliki pengguna setelah identitasnya terverifikasi. Penerapan autentikasi dua faktor menjadi semakin umum sebagai lapisan keamanan tambahan selain kata sandi konvensional.
+
+Kesimpulan
+
+Pemahaman menyeluruh terhadap konsep dasar ilmu komputer, mulai dari algoritma, struktur data, pemrograman, basis data, jaringan komputer, sistem operasi, rekayasa perangkat lunak, hingga kecerdasan buatan, merupakan bekal penting bagi mahasiswa informatika. Setiap topik saling berkaitan dan membentuk landasan yang kuat untuk mempelajari teknologi yang lebih kompleks di masa depan, termasuk pengembangan model bahasa besar seperti yang akan dibangun dalam proyek tiny GPT ini.
